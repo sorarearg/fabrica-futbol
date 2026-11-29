@@ -1758,5 +1758,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-11-29",
+    "hora": "16:14",
+    "serie": "undia",
+    "titulo": "El séptimo de Messi",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17914666413309812"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "H8DpGSW42fE"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1858364038530176"
+      }
+    },
+    "extra": true
   }
 ]

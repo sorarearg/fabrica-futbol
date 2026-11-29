@@ -1,45 +1,5 @@
 [
   {
-    "fecha": "2026-11-20",
-    "carpeta": "2026-11-20-efe1",
-    "archivos": [
-      "2026-11-20-efe1/video.mp4",
-      "2026-11-20-efe1/thumb.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-11-20",
-    "carpeta": "2026-11-20-efe2",
-    "archivos": [
-      "2026-11-20-efe2/video.mp4",
-      "2026-11-20-efe2/thumb.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-11-20",
-    "carpeta": "2026-11-20",
-    "archivos": [
-      "2026-11-20/video.mp4",
-      "2026-11-20/thumb.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-11-21",
-    "carpeta": "2026-11-21-efe1",
-    "archivos": [
-      "2026-11-21-efe1/video.mp4",
-      "2026-11-21-efe1/thumb.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-11-21",
-    "carpeta": "2026-11-21",
-    "archivos": [
-      "2026-11-21/video.mp4",
-      "2026-11-21/thumb.jpg"
-    ]
-  },
-  {
     "fecha": "2026-11-22",
     "carpeta": "2026-11-22-efe1",
     "archivos": [
@@ -125,6 +85,14 @@
     "archivos": [
       "2026-11-27/video.mp4",
       "2026-11-27/thumb.jpg"
+    ]
+  },
+  {
+    "fecha": "2026-11-29",
+    "carpeta": "2026-11-29-efe1",
+    "archivos": [
+      "2026-11-29-efe1/video.mp4",
+      "2026-11-29-efe1/thumb.jpg"
     ]
   }
 ]
