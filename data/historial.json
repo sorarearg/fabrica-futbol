@@ -1780,5 +1780,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-08",
+    "hora": "21:52",
+    "serie": "mitos",
+    "titulo": "¿Existió el bidón de Branco?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18654989452045864"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "vBgXxUtyrxk"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2488382175236352"
+      }
+    },
+    "extra": false
   }
 ]
