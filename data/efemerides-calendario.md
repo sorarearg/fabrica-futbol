@@ -2,132 +2,78 @@
 
 Se arma solo a principio de mes. Para descartar una, cambiá su "estado" a "descartada" en `data/efemerides.json`.
 
-**lunes 26/10**
-- Fundación de la Football Association (FA) y nacimiento del fútbol moderno (1863) (8) · pendiente
-- Colombia renuncia oficialmente a la organización del Mundial de 1986, abriendo el camino para México 86 y la gloria argentina (1982) (8) · pendiente
+**jueves 10/12**
+- River Plate se consagra campeón invicto de la Copa Sudamericana 2014, el primer título internacional del histórico ciclo de Marcelo Gallardo tras 17 años de sequía. (8) · pendiente
 
-**miércoles 28/10**
-- Nacimiento de Garrincha, leyenda mundial y pesadilla de los laterales (9) · pendiente
-- Juan Manuel Fangio se corona por primera vez en Fórmula 1 (8) · pendiente
+**viernes 11/12**
+- Trágica muerte de José Luis Cuciuffo, campeón del mundo con la Selección Argentina en México 1986 y referente de Boca Juniors, Vélez y Talleres (8) · pendiente
+- Nacimiento de Ricardo Giusti, pieza clave de la Selección campeona del mundo en México 1986 e ídolo multicampeón con Independiente (campeón de América y del Mundo en 1984) (8) · pendiente
 
-**viernes 30/10**
-- Nacimiento de Diego Armando Maradona, el más grande de todos los tiempos (10) · pendiente
-- Primer título oficial de la Selección Argentina (Copa América 1921) (9) · pendiente
-- Patronato campeón de la Copa Argentina 2022, gesta histórica para el fútbol del interior (8) · pendiente
+**sábado 12/12**
+- Newell's Old Boys se corona campeón del Torneo Apertura 2004 con una histórica caravana de 40.000 hinchas a Avellaneda (8) · pendiente
 
-**sábado 31/10**
-- Marco van Basten, una de las máximas leyendas del fútbol mundial y goleador histórico de los Países Bajos. (8) · pendiente
-- Dunga, capitán de la selección brasileña campeona del mundo en 1994 y figura clásica de los superclásicos sudamericanos. (8) · pendiente
+**domingo 13/12**
+- River Plate campeón de la Copa Intercontinental 1986 (9) · pendiente
 
-**domingo 1/11**
-- Fundación del Club Atlético Huracán (8) · pendiente
-- Nacimiento de Alfio 'Coco' Basile (8) · pendiente
+**lunes 14/12**
+- River Plate se consagra campeón del mundo por primera vez al vencer 1-0 a Steaua de Bucarest con gol de Antonio Alzamendi en Tokio (9) · pendiente
+- Boca Juniors se consagra tricampeón del mundo al vencer por penales al Milan de Ancelotti en Yokohama tras igualar 1-1 (9) · pendiente
+- Boca Juniors empata 2-2 con River en el Monumental con dos goles de Madurga y se consagra campeón del Torneo Nacional con vuelta olímpica incluida (8) · pendiente
 
-**lunes 2/11**
-- Fundación del Club Atlético San Martín de Tucumán (8) · pendiente
+**martes 15/12**
+- El retiro obligado de Sergio 'Kun' Agüero del fútbol profesional por una afección cardíaca (9) · pendiente
 
-**martes 3/11**
-- Fundación del Club Atlético Newell’s Old Boys (9) · pendiente
-- Fundación de la Asociación del Fútbol Argentino (AFA) (9) · pendiente
-- Nacimiento de Gerd Müller, el 'Bombardero de la Nación' (8) · pendiente
+**jueves 17/12**
+- Vélez Sarsfield se consagra campeón del Torneo Apertura 1995 tras golear 3-0 a Independiente en Avellaneda (8) · pendiente
+- Nacimiento de Wálter Gómez, legendario delantero uruguayo e ídolo de River Plate ('la gente ya no come por ver a Walter Gómez') (8) · pendiente
 
-**miércoles 4/11**
-- Racing Club campeón de la Copa Intercontinental 1967 (10) · pendiente
-- Final de la Copa Libertadores 2023 (Fluminense vs Boca) (9) · pendiente
+**viernes 18/12**
+- Argentina se consagra campeona del mundo en Catar 2022 tras vencer a Francia por penales (10) · pendiente
+- Racing Club desciende a la Primera B tras perder ante Racing de Córdoba (9) · pendiente
+- Independiente se corona campeón de Primera División por primera vez en el profesionalismo con una goleada 8-2 a Lanús (8) · pendiente
+- Boca Juniors se consagra bicampeón del profesionalismo al vencer 3-0 a Tigre (8) · pendiente
 
-**jueves 5/11**
-- Alejandro Sabella: El prócer que nos llevó a la final de Brasil 2014 y estandarte de la identidad Pincharrata. (10) · pendiente
-- Oleg Blojín: El mito soviético, Balón de Oro y verdugo de defensas en los años 70 y 80. (8) · pendiente
-- Uwe Seeler: El eterno goleador alemán, leyenda viva del Hamburgo y símbolo de la perseverancia teutona. (8) · pendiente
+**sábado 19/12**
+- El robo de la Copa Jules Rimet en Brasil (8) · pendiente
 
-**viernes 6/11**
-- Roberto Telch, la 'Oveja' y su huella en San Lorenzo (8) · pendiente
+**domingo 20/12**
+- Boca Juniors campeón del Torneo Apertura 1992 tras 11 años de sequía local (9) · pendiente
 
-**sábado 7/11**
-- Martín Palermo: 'El Optimista del Gol' (10) · pendiente
-- Luigi Riva: Leyenda histórica del fútbol italiano (Rombo di Tuono) (9) · pendiente
-- Carlos Arregui: El 'Mago' de Ferro Carril Oeste (8) · pendiente
+**lunes 21/12**
+- Lionel Messi gana su primer premio al Jugador Mundial de la FIFA en 2009 (10) · pendiente
 
-**domingo 8/11**
-- Sebastián Battaglia: el jugador más ganador de la historia de Boca Juniors (9) · pendiente
+**martes 22/12**
+- Boca Juniors campeón del Nacional 1976 ante River con el histórico gol de tiro libre fantasma de Rubén Suñé en cancha de Racing (9) · pendiente
+- Independiente se consagra campeón del Metropolitano 1983 venciendo a Racing Club, que ya había consumado su descenso (9) · pendiente
+- Nacimiento de Alcides Ghiggia, héroe eterno de la selección uruguaya y autor del gol decisivo en el Maracanazo de 1950 (8) · pendiente
 
-**lunes 9/11**
-- Helenio Herrera (Fallecimiento) (9) · pendiente
-- Sergio Batista (Nacimiento) (8) · pendiente
+**miércoles 23/12**
+- Boca Juniors se consagra campeón del Torneo Nacional 1970 tras vencer 2-1 a Rosario Central en la final jugada en River Plate, con gol agónico de Jorge Coch en tiempo suplementario. (8) · pendiente
 
-**martes 10/11**
-- La despedida de Diego Armando Maradona del fútbol profesional (10) · pendiente
-- El nacimiento de Ernesto Duchini, maestro formador de juveniles (9) · pendiente
+**jueves 24/12**
+- Nacimiento de Alexis Mac Allister, campeón del mundo con la Selección Argentina en Qatar 2022 y figura de la Scaloneta (9) · pendiente
+- Fundación del Club Atlético Rosario Central, uno de los clubes más tradicionales, populosos y pasionales del fútbol argentino (9) · pendiente
+- Nacimiento de Marcelo Salas, notable delantero chileno e ídolo histórico de River Plate en la década del '90 (8) · pendiente
 
-**miércoles 11/11**
-- Final de la Copa Libertadores 2018 (Ida) entre Boca y River (10) · pendiente
-- Natalio Pescia: El gran ídolo y símbolo de Boca Juniors (8) · pendiente
-- Attilio Demaría: Bicampeón del mundo con Italia, gloria de San Lorenzo (8) · pendiente
+**viernes 25/12**
+- Nacimiento de Félix Loustau (1922), legendario puntero izquierdo de 'La Máquina' de River Plate y múltiple campeón de América con la Selección Argentina (9) · pendiente
+- Nacimiento de Jairzinho (1944), histórico delantero brasileño, campeón del mundo en México 1970 marcando goles en todos los partidos (8) · pendiente
 
-**jueves 12/11**
-- Enzo Francescoli: El Príncipe y su impacto en River Plate (9) · pendiente
+**sábado 26/12**
+- Fallecimiento de Guillermo Stábile, goleador del Mundial 1930 y DT multicampeón de la Selección Argentina (6 Copas América) (8) · pendiente
 
-**viernes 13/11**
-- Juan Alberto Schiaffino (Fallecimiento) (9) · pendiente
+**domingo 27/12**
+- River Plate asciende por primera vez a Primera División tras ganarle la final de Segunda a Racing Club por 7 a 0 (9) · pendiente
 
-**sábado 14/11**
-- El fallecimiento del 'Toto' Lorenzo (9) · pendiente
+**lunes 28/12**
+- Racing Club logra el primer título de su historia al vencer a San Isidro, dando inicio al glorioso ciclo del heptacampeonato y al apodo de 'La Academia' (8) · pendiente
 
-**domingo 15/11**
-- Adolfo Pedernera: El Maestro de La Máquina (10) · pendiente
-- Camilo Cervino: Histórico goleador y leyenda de Independiente (8) · pendiente
-- Paulo Dybala: La Joya del fútbol argentino actual (8) · pendiente
+**martes 29/12**
+- Fallecimiento de Pelé, máximo ídolo del fútbol brasileño y tricampeón mundial (10) · pendiente
+- Vélez Sarsfield se consagra campeón de Primera División por primera vez en su historia tras vencer 4-2 a Racing en el triangular del Torneo Nacional 1968 (9) · pendiente
+- Nacimiento de Norberto Madurga, multicampeón e ídolo de Boca Juniors, recordado por su histórico doblete a River en el Monumental para consagrarse en 1969 (8) · pendiente
 
-**lunes 16/11**
-- Héctor Cúper: técnico subcampeón de Champions y referente táctico argentino (8) · pendiente
-
-**martes 17/11**
-- Javier Zanetti, récord histórico en la Selección Argentina (9) · pendiente
-- Claudio 'El Capitán' Marangoni (8) · pendiente
-
-**jueves 19/11**
-- El gol número 1000 de Pelé en el Maracaná (10) · pendiente
-- Laurent Blanc, campeón del mundo y figura europea (8) · pendiente
-
-**viernes 20/11**
-- Inicio del Mundial de Catar 2022 (10) · pendiente
-- Nacimiento del 'Tata' Martino (8) · pendiente
-
-**sábado 21/11**
-- El histórico Maracanazo de Argentina: primera derrota de Brasil como local en Eliminatorias y Argentina como líder histórico en puntos en Sudamérica (10) · pendiente
-
-**domingo 22/11**
-- La derrota de la Selección Argentina ante Arabia Saudita en Qatar 2022 (10) · pendiente
-- Juan Carlos Muñoz, el integrante de 'La Máquina' de River (8) · pendiente
-- Pío Corcuera, figura histórica y goleador de Boca Juniors (8) · pendiente
-
-**lunes 23/11**
-- El título de Racing en la Copa Sudamericana 2024 (9) · pendiente
-- El fallecimiento de Antonio Sastre, leyenda del fútbol argentino (9) · pendiente
-- La final de la Copa Libertadores 2019: Flamengo vs River (8) · pendiente
-
-**miércoles 25/11**
-- Fallecimiento de Diego Armando Maradona (10) · pendiente
-- Fallecimiento de George Best (8) · pendiente
-
-**jueves 26/11**
-- Título de Boca Juniors en 1944: el bicampeonato xeneize (8) · pendiente
-- Homenaje a Ángel Tulio Zof: prócer de Rosario Central (8) · pendiente
-
-**viernes 27/11**
-- Fundación del Quilmes Atlético Club (9) · pendiente
-
-**sábado 28/11**
-- Boca Juniors campeón de la Copa Intercontinental 2000: El día que el 'Virrey' Bianchi y Palermo silenciaron al Real Madrid en Tokio (10) · pendiente
-- La tragedia del Chapecoense: Un luto que conmovió al mundo entero y golpeó profundamente el corazón del fútbol sudamericano (9) · pendiente
-
-**domingo 29/11**
-- Lionel Messi: Séptimo Balón de Oro (2021) (10) · pendiente
-- Boca Juniors campeón en el Superclásico (1964) (9) · pendiente
-- Héctor 'Manco' Castro: Leyenda uruguaya (8) · pendiente
-- Manuel 'El Maestro' Pelegrina: El máximo goleador de Estudiantes (8) · pendiente
-
-**lunes 30/11**
-- El origen del fútbol internacional: Escocia vs. Inglaterra (1872) (9) · pendiente
-- Gary Lineker: Verdugo de Argentina en el '86 y leyenda mundial (8) · pendiente
+**jueves 31/12**
+- Nacimiento de Sir Alex Ferguson (1941), uno de los directores técnicos más grandes e influyentes de la historia del fútbol mundial. (8) · pendiente
+- Johan Cruyff es galardonado con el Balón de Oro (1973), consagrándose como el mejor futbolista europeo del año tras su llegada al Barcelona. (8) · pendiente
 
