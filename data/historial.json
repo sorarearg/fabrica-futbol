@@ -1802,5 +1802,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "16:07",
+    "serie": "undia",
+    "titulo": "El éxodo leproso a Avellaneda",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17977155474193384"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "JqbQQL_MHmc"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1578155247479416"
+      }
+    },
+    "extra": true
   }
 ]
