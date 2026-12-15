@@ -4,7 +4,8 @@ on:
   schedule:
     # Cada 30 minutos, de 11:07 a 23:37 (hora de Argentina), se fija si toca publicar.
     # El horario de cada día se cambia en config.json → "horarios".
-    # Si GitHub se atrasa y se pasa la hora, publica igual apenas pueda (hasta 3 horas después).
+    # GitHub dispara pocas veces: con el primer aviso de las 5 h 30 previas fabrica y espera la hora exacta.
+    # Si se atrasa y se pasa la hora, publica igual apenas pueda (hasta 4 horas después).
     - cron: "7,37 14-23 * * *"
     - cron: "7,37 0-2 * * *"
   workflow_dispatch:
@@ -21,6 +22,12 @@ on:
         description: "¿Publicar en las redes? (si no, solo genera y lo podés ver acá)"
         type: boolean
         default: true
+
+# Una corrida por vez: si llega otro aviso mientras una espera para publicar, queda en cola y,
+# cuando le toca, ve que hoy ya se publicó y no hace nada (nunca dos videos el mismo día).
+concurrency:
+  group: diario-futbol
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -52,7 +59,7 @@ jobs:
       cancel-in-progress: false
     if: needs.reloj.outputs.si == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 360
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
