@@ -1824,5 +1824,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "20:02",
+    "serie": "mitos",
+    "titulo": "El clásico que cruzó a los Milito",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18121182109832975"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "IyTyE-o-E3U"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1537239055130559"
+      }
+    },
+    "extra": false
   }
 ]
