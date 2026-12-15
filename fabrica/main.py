@@ -449,8 +449,9 @@ def muestra():
 
 
 # ---------------------------------------------------------------- horarios
-VENTANA = (30, 60)  # se arranca entre 60 y 30 minutos antes del horario (el reloj corre cada 30 min)
-TARDE_MAX = 180     # si el reloj de GitHub se atrasa, publica igual hasta 3 horas después del horario
+VENTANA = (0, 330)  # GitHub dispara el reloj pocas veces y tarde: con el primer aviso de las 5 h 30 previas
+                    # se fabrica el video y la corrida queda esperando hasta la hora exacta para publicarlo
+TARDE_MAX = 240     # si el reloj de GitHub se atrasa, publica igual hasta 4 horas después del horario
 INTENTOS_MAX = 2    # si falla, lo reintenta una vez más ese día (no más, para no llenarte de avisos)
 
 
@@ -757,7 +758,7 @@ def esperar():
     if not objetivo:
         return
     segundos = (objetivo - util.ahora()).total_seconds()
-    if 0 < segundos < 70 * 60:
+    if 0 < segundos < 340 * 60:
         util.log(f"Video listo. Espero {segundos / 60:.0f} minutos para publicar a las {objetivo:%H:%M}.")
         time.sleep(segundos)
 
