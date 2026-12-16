@@ -1846,5 +1846,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "20:01",
+    "serie": "quefue",
+    "titulo": "El crack que Cristiano temía",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18213454042373829"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "PQi_9gXICx0"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1485042369762881"
+      }
+    },
+    "extra": false
   }
 ]
