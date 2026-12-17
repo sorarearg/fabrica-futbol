@@ -334,7 +334,7 @@ def _fondos(escenas, tiempos, trabajo, seed):
                     img = trabajo / f"img{i}.png"
                     if not img.exists():
                         video.make_image(esc.get("prompt") or "", "", img, seed + i, esc.get("emoji") or "💡")
-                    broll.clip_de_imagen(img, largo, destino, acercar=(n % 2 == 0))
+                    broll.clip_de_imagen(img, largo, destino, acercar=(n % 2 == 0), golpe=(n == 0))
                 else:
                     broll.clip_tarjeta(esc.get("emoji") or "💡", largo, destino, acercar=(n % 2 == 0))
             segmentos.append(destino)
@@ -464,7 +464,7 @@ def _fondos_ilustrados(escenas, tiempos, trabajo, seed):
         if foto:
             creditos.setdefault(foto["credito"], foto["nombre"])
             fotos_usadas.setdefault(foto["nombre"], foto["ruta"])
-            broll.clip_de_imagen(foto["ruta"], dur, destino, acercar=(n % 2 == 0))
+            broll.clip_de_imagen(foto["ruta"], dur, destino, acercar=(n % 2 == 0), golpe=(n == 0))
             segmentos.append(destino)
             motores["foto de Commons"] = motores.get("foto de Commons", 0) + 1
             n += 1
@@ -479,7 +479,7 @@ def _fondos_ilustrados(escenas, tiempos, trabajo, seed):
             motor = video.make_image(prompt, "", img, seed + i * 10 + k, esc.get("emoji") or "📜")
             motores[motor] = motores.get(motor, 0) + 1
             primera_imagen = primera_imagen or (img if motor != "tarjeta" else None)
-            broll.clip_de_imagen(img, dur / cortes, destino, acercar=(n % 2 == 0))
+            broll.clip_de_imagen(img, dur / cortes, destino, acercar=(n % 2 == 0), golpe=(n == 0))
             segmentos.append(destino)
             n += 1
     # control: ningún clip de stock con títulos, letras o marcas de agua encima

@@ -5,11 +5,11 @@ DURACIÓN
 - Nunca dejes la historia inconclusa ni sin el dato que la hace interesante.
 
 ESTRUCTURA
-1. Gancho (escena 1, máximo 14 palabras): el momento más fuerte, un nombre conocido o un dato que choque.
+1. Gancho (escena 1, máximo 12 palabras): arrancá con una pregunta que pique desde la primera palabra ("¿Por qué...?", "¿Sabías que...?", "¿Cómo puede ser que...?") o con el dato que choca, siempre con el nombre conocido (Messi, Boca, River, la Selección) adentro. Nada de presentaciones ni fechas al principio: la fecha va después. Lo que se ve en la escena 1 tiene que ser la foto o la ilustración más fuerte de la historia.
 2. Lo mejor antes del segundo 10 (más o menos las primeras 25 palabras): el giro o el dato que sorprende.
 3. Desarrollo: los hechos en orden, una idea por escena.
 4. Desenlace clarísimo (en Mitos: el veredicto).
-5. Cierre corto para compartir o comentar, coherente con lo que se contó: si ya diste un veredicto, no preguntes "¿mito o verdad?" (preguntá otra cosa: otra anécdota, etiquetar a alguien, una opinión).
+5. Cierre corto que pinche el orgullo de hincha o la discusión ("Etiquetá a un hincha de Racing", "¿Tu club tiene una así?", "¿Quién fue mejor?"), coherente con lo que se contó: si ya diste un veredicto, no preguntes "¿mito o verdad?" (preguntá otra cosa: otra anécdota, etiquetar a alguien, una opinión).
 
 ESCENAS
 - Entre 6 y 16 escenas. Cada escena es una o dos frases cortas (de 5 a 16 palabras en total).

@@ -141,8 +141,9 @@ def recortar(origen, dur, destino, desde=None):
     return destino
 
 
-def clip_de_imagen(img, dur, destino, acercar=True):
-    """Imagen cuadrada → fondo vertical desenfocado + imagen al centro con zoom lento."""
+def clip_de_imagen(img, dur, destino, acercar=True, golpe=False):
+    """Imagen cuadrada → fondo vertical desenfocado + imagen al centro con zoom lento.
+    golpe=True (primera escena): arranca muy cerca y se abre rápido, para que haya movimiento desde el cuadro 1."""
     base = Image.open(img).convert("RGB")
     if base.height / base.width > 1.2:
         # imagen vertical: ocupa toda la pantalla
@@ -165,6 +166,9 @@ def clip_de_imagen(img, dur, destino, acercar=True):
     fondo.save(compuesto)
     cuadros = max(1, round(dur * FPS))
     z = f"1+0.08*on/{cuadros}" if acercar else f"1.08-0.08*on/{cuadros}"
+    if golpe:
+        r = min(18, max(2, cuadros // 3))  # ~0,6 s de "golpe de cámara" y después acercamiento lento
+        z = f"if(lt(on,{r}),1.40-0.34*on/{r},1.06+0.06*(on-{r})/{max(1, cuadros - r)})"
     flt = (f"scale={int(W * 1.5)}:{int(H * 1.5)},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
            f":d={cuadros}:s={W}x{H}:fps={FPS},format=yuv420p")
     _run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-i", str(compuesto),

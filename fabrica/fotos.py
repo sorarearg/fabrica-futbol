@@ -29,13 +29,43 @@ def _archivo_principal(nombre):
         # si el título no coincide exacto, busca el artículo más parecido
         b = _api(f"https://{idioma}.wikipedia.org/w/api.php", action="query", list="search", srsearch=nombre, srlimit=1)
         hits = (b.get("query") or {}).get("search") or []
-        if hits and hits[0]["title"] != nombre:
+        if hits and hits[0]["title"] != nombre and _mismo(nombre, hits[0]["title"]):
             d = _api(f"https://{idioma}.wikipedia.org/w/api.php", action="query", titles=hits[0]["title"],
                      prop="pageimages", piprop="name", redirects=1)
             paginas = (d.get("query") or {}).get("pages") or []
-            if paginas and paginas[0].get("pageimage"):
+            if paginas and paginas[0].get("pageimage") and _archivo_de(nombre, paginas[0]["pageimage"]):
                 return paginas[0]["pageimage"]
+        elif hits and hits[0]["title"] != nombre:
+            util.log("Foto de", nombre, ": el artículo más parecido es", hits[0]["title"], "→ no es la misma persona, no la uso")
     return None
+
+
+def _sin_tildes(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn")
+
+
+def _palabras(t):
+    return [w for w in re.findall(r"[a-z0-9]+", _sin_tildes(t)) if len(w) >= 3]
+
+
+def _mismo(nombre, titulo):
+    """El artículo encontrado por búsqueda tiene que ser de la misma persona o lugar: todas las palabras
+    importantes del nombre pedido (o al menos el apellido y otra) tienen que estar en el título."""
+    pedidas = [w for w in _palabras(nombre) if w not in ("del", "los", "las", "club", "atletico", "estadio")]
+    tit = set(_palabras(re.sub(r"\(.*?\)", "", titulo)))
+    if not pedidas:
+        return False
+    if pedidas[-1] not in tit:
+        return False
+    return sum(w in tit for w in pedidas) >= min(2, len(pedidas))
+
+
+def _archivo_de(nombre, archivo):
+    """Cuando la foto vino de una búsqueda, el nombre del archivo tiene que mencionar a la persona."""
+    pal = _palabras(nombre)
+    arch = _sin_tildes(archivo)
+    return bool(pal) and any(w in arch for w in pal if len(w) >= 4)
 
 
 def _limpio(html):
