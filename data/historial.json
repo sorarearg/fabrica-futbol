@@ -1868,5 +1868,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "18:01",
+    "serie": "pantalla_archivo",
+    "titulo": "¿Bilardo te revisaba la heladera?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18138157198826689"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "3Y0z96YZ4sE"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1150604604410328"
+      }
+    },
+    "extra": false
   }
 ]
