@@ -202,7 +202,7 @@
   "prioritarias": {
     "pantalla": 4
   },
-  "intro_tapa": true,
+  "intro_tapa": false,
   "aperturas": {
     "mitos": "diario",
     "pantalla": "diario",
