@@ -1912,5 +1912,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-18",
+    "hora": "19:52",
+    "serie": "previa",
+    "titulo": "Arsenal defiende la punta de Premier",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18097025597200968"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "EZOd_LfTiZ4"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2090399678276938"
+      }
+    },
+    "extra": false
   }
 ]
