@@ -1956,5 +1956,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-19",
+    "hora": "18:01",
+    "serie": "mitos",
+    "titulo": "¿El maleficio de los gatos de Racing?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17956438887346158"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "pein8uRgXTw"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1755091542887333"
+      }
+    },
+    "extra": false
   }
 ]
