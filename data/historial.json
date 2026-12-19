@@ -1934,5 +1934,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-19",
+    "hora": "13:09",
+    "serie": "undia",
+    "titulo": "¿Cómo se robaron la Copa Jules Rimet?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17964330000273367"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "xntlBUmVFiI"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2183423709234050"
+      }
+    },
+    "extra": true
   }
 ]
