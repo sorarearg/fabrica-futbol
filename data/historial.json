@@ -1978,5 +1978,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-20",
+    "hora": "18:01",
+    "serie": "cabalas",
+    "titulo": "El ritual insólito de Goycochea",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18015262553776333"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "uPykDI0V2Eo"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1503447961133721"
+      }
+    },
+    "extra": false
   }
 ]
