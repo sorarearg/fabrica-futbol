@@ -2000,5 +2000,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-21",
+    "hora": "19:07",
+    "serie": "actualidad",
+    "titulo": "Arde Europa y manda la Lazio",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18136412533845279"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "mybncWqCEhg"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2126862288018473"
+      }
+    },
+    "extra": false
   }
 ]
