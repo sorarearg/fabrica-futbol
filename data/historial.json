@@ -2022,5 +2022,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-22",
+    "hora": "13:09",
+    "serie": "undia",
+    "titulo": "El gol fantasma de Boca a River",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18384769666241731"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "hNvau7ZW0hE"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2151874125442714"
+      }
+    },
+    "extra": true
   }
 ]
