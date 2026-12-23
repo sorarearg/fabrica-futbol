@@ -40,14 +40,14 @@
   "postales_por_video": 0,
   "fuentes_por_video": 2,
   "plan_semanal": {
-    "1": "actualidad",
+    "1": ["insolitos", "cabalas", "mitos"],
     "2": "mitos",
     "3": "quefue",
     "4": [
       "pantalla",
       "pantalla_archivo"
     ],
-    "5": "previa",
+    "5": ["cabalas", "insolitos", "records", "apodos"],
     "6": "mitos",
     "7": [
       "pantalla",
@@ -71,7 +71,7 @@
   },
   "efemerides": {
     "activas": true,
-    "umbral": 8,
+    "umbral": 9,
     "horarios": [
       "12:30"
     ]
