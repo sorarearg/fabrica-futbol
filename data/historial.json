@@ -2044,5 +2044,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-23",
+    "hora": "13:32",
+    "serie": "undia",
+    "titulo": "Boca campeón Nacional 1970",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18104691869427446"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "XUON_i1a-5U"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1916110109402862"
+      }
+    },
+    "extra": true
   }
 ]
