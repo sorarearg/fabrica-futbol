@@ -2066,5 +2066,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-23",
+    "hora": "18:01",
+    "serie": "quefue",
+    "titulo": "De jugar con CR7 a cuidar enfermos",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18152894017574292"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "pyG2JAm3D-I"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2688050958349339"
+      }
+    },
+    "extra": false
   }
 ]
