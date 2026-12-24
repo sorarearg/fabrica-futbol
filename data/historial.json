@@ -2110,5 +2110,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-24",
+    "hora": "18:01",
+    "serie": "pantalla_archivo",
+    "titulo": "¿Ronaldinho no entrenaba temprano?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18011038595794733"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "4RAsALu3g9M"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1748327230193237"
+      }
+    },
+    "extra": false
   }
 ]
