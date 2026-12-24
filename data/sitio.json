@@ -1,13 +1,5 @@
 [
   {
-    "fecha": "2026-12-16",
-    "carpeta": "2026-12-16",
-    "archivos": [
-      "2026-12-16/video.mp4",
-      "2026-12-16/thumb.jpg"
-    ]
-  },
-  {
     "fecha": "2026-12-17",
     "carpeta": "2026-12-17-efe1",
     "archivos": [
@@ -101,6 +93,14 @@
     "archivos": [
       "2026-12-23/video.mp4",
       "2026-12-23/thumb.jpg"
+    ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "carpeta": "2026-12-24-efe1",
+    "archivos": [
+      "2026-12-24-efe1/video.mp4",
+      "2026-12-24-efe1/thumb.jpg"
     ]
   }
 ]

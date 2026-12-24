@@ -2088,5 +2088,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-24",
+    "hora": "13:43",
+    "serie": "undia",
+    "titulo": "El pibe que se adueñó de Qatar",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18135292759885418"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "wIxnX15YcpI"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1201763635588940"
+      }
+    },
+    "extra": true
   }
 ]
