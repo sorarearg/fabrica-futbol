@@ -2154,5 +2154,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-25",
+    "hora": "18:01",
+    "serie": "records",
+    "titulo": "El insólito récord Guinness de Palermo",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18138753026492669"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "liwZUgsbPRM"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1815712992844636"
+      }
+    },
+    "extra": false
   }
 ]
