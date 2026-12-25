@@ -2132,5 +2132,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-25",
+    "hora": "13:50",
+    "serie": "undia",
+    "titulo": "El wing que inventó el ida y vuelta",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18087424859573939"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "uEpiaIPpcD0"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "30115841958040599"
+      }
+    },
+    "extra": true
   }
 ]
