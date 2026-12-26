@@ -2176,5 +2176,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-26",
+    "hora": "18:01",
+    "serie": "mitos",
+    "titulo": "¿La maldición de Tilcara fue real?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18081283379478380"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "Sk8u0LmuzpQ"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1698780214957838"
+      }
+    },
+    "extra": false
   }
 ]
