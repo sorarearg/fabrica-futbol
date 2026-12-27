@@ -2220,5 +2220,27 @@
       }
     },
     "extra": true
+  },
+  {
+    "fecha": "2026-12-27",
+    "hora": "18:01",
+    "serie": "ascenso",
+    "titulo": "El mito del Trinche Carlovich",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17963705499334903"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "u9WUDYlvSeA"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1175537525260531"
+      }
+    },
+    "extra": false
   }
 ]
