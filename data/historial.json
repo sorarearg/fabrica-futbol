@@ -2198,5 +2198,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-27",
+    "hora": "13:58",
+    "serie": "undia",
+    "titulo": "El primer ascenso de River en 1908",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17874849915659966"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "6_7jruCZatk"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "4832874160325305"
+      }
+    },
+    "extra": true
   }
 ]
