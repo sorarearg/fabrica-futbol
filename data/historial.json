@@ -2242,5 +2242,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-28",
+    "hora": "20:59",
+    "serie": "insolitos",
+    "titulo": "El día que Enzo Pérez fue arquero",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18354362305268055"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "zawRcho8oy4"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1886922805982169"
+      }
+    },
+    "extra": false
   }
 ]
