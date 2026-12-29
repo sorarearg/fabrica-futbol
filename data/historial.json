@@ -2264,5 +2264,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-29",
+    "hora": "18:16",
+    "serie": "mitos",
+    "titulo": "¿Cantona se arrepintió de la patada?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17988362300907662"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "A0eZOOKeJ6Q"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1206516888450631"
+      }
+    },
+    "extra": false
   }
 ]
