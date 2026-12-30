@@ -1,21 +1,5 @@
 [
   {
-    "fecha": "2026-12-22",
-    "carpeta": "2026-12-22-efe1",
-    "archivos": [
-      "2026-12-22-efe1/video.mp4",
-      "2026-12-22-efe1/thumb.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-12-22",
-    "carpeta": "2026-12-22",
-    "archivos": [
-      "2026-12-22/video.mp4",
-      "2026-12-22/thumb.jpg"
-    ]
-  },
-  {
     "fecha": "2026-12-23",
     "carpeta": "2026-12-23-efe1",
     "archivos": [
@@ -101,6 +85,14 @@
     "archivos": [
       "2026-12-29/video.mp4",
       "2026-12-29/thumb.jpg"
+    ]
+  },
+  {
+    "fecha": "2026-12-30",
+    "carpeta": "2026-12-30",
+    "archivos": [
+      "2026-12-30/video.mp4",
+      "2026-12-30/thumb.jpg"
     ]
   }
 ]

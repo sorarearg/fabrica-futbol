@@ -2286,5 +2286,27 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-30",
+    "hora": "18:01",
+    "serie": "quefue",
+    "titulo": "De jugar con Cristiano a ser enfermero",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18112554542341483"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "_CuDWO8jHYM"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2618908228578053"
+      }
+    },
+    "extra": false
   }
 ]
