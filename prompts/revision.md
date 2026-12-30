@@ -8,5 +8,6 @@ Revisá el guion como si fueras un editor futbolero argentino que odia los texto
 7. Título: máximo 40 caracteres contando espacios. Si se pasa, acortalo sin perder la gracia.
 8. Prompts de imagen: en inglés, sin nombres de personas reales, sin escudos ni logos ni texto, con la época correcta. El campo foto: solo nombres reales tal como figuran en Wikipedia. En Mitos, que el veredicto coincida con lo que dice la última parte del guion.
 9. Carteles (campo cartel de las escenas): cada número, resultado, año, posición, nombre y texto tiene que estar en el MATERIAL DE REFERENCIA; si uno no está, corregilo con el material o poné "cartel": null. Un cartel tipo cita solo queda si la frase aparece textual en el material; si no, cambialo por uno tipo palabras con la idea, sin comillas ni autor. El nombre del diario de un titular siempre inventado. Nunca carteles en la escena 1 ni en dos escenas seguidas; máximo 4.
-10. Puntuá de 1 a 10: exactitud, gancho, final, voz futbolera argentina. Si alguna da menos de 8, corregí y volvé a puntuar (máximo 2 vueltas).
+10. Campo destacar: cada cifra o nombre tiene que coincidir con lo que dice esa escena y con el material de referencia; si no, dejalo vacío. Nunca en la escena 1.
+11. Puntuá de 1 a 10: exactitud, gancho, final, voz futbolera argentina. Si alguna da menos de 8, corregí y volvé a puntuar (máximo 2 vueltas).
 Revisá TODOS los textos del JSON. No cambies la estructura. Devolvé solo el JSON final, con la misma forma exacta que recibiste.

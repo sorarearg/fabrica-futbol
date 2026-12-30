@@ -123,6 +123,12 @@ def _anotar_sitio(anteriores, p):
         {"fecha": p["fecha"], "carpeta": carpeta, "archivos": [a["video"], a["portada"]] + a["placas"]}])
 
 
+def _previo(h):
+    """Título previo con su protagonista, para que la IA no cuente dos veces la misma historia."""
+    prot = h.get("protagonista") or ""
+    return h["titulo"] + (f" [protagonista: {prot}]" if prot else "")
+
+
 def generar(simulado=False):
     cfg = util.config()
     os.environ.setdefault("TTS_VOICE", cfg.get("voz", "es-AR-TomasNeural"))
@@ -154,7 +160,7 @@ def generar(simulado=False):
 
     historial = util.leer_json("data/historial.json", [])
     usados = {f for h in historial for f in h.get("fuentes", [])}
-    titulos = [h["titulo"] for h in reversed(historial)]
+    titulos = [_previo(h) for h in reversed(historial)]
 
     fuentes = []
     clave_yt = util.secreto("YT_API_KEY")
@@ -267,7 +273,8 @@ def publicar(base_url):
     historial = util.leer_json("data/historial.json", [])
     historial.append({"fecha": p["fecha"], "hora": util.ahora().strftime("%H:%M"), "serie": p["serie"],
                       "titulo": p["titulo"], "fuentes": p["fuentes"], "resultados": resultados,
-                      "extra": p.get("extra", False)})
+                      "extra": p.get("extra", False),
+                      "protagonista": ((p.get("contenido") or {}).get("miniatura") or {}).get("foto", "")})
     util.guardar_json("data/historial.json", historial[-400:])
     if p.get("efemeride_n") is not None:
         _marcar_efemeride(p["fecha"], p["efemeride_n"], "publicada")
@@ -401,7 +408,7 @@ def muestra():
     tema = (os.getenv("TEMA") or "").strip() or None
     segundos = float(os.getenv("SEGUNDOS") or 12)
     util.log("Muestra · tema:", tema or "lo elige la IA")
-    titulos = [h["titulo"] for h in reversed(util.leer_json("data/historial.json", []))]
+    titulos = [_previo(h) for h in reversed(util.leer_json("data/historial.json", []))]
     clave_serie, serie, contenido = _escribir_con_respaldo(cfg, escritor, [], titulos, tema)
     contenido["fecha_tapa"] = _fecha_tapa(contenido)
     contenido["serie_clave"] = clave_serie

@@ -15,6 +15,7 @@ ESCENAS
 - Entre 6 y 16 escenas. Cada escena es una o dos frases cortas (de 5 a 16 palabras en total).
 - texto_voz: lo que se dice, escrito para el oído (números en palabras).
 - texto_pantalla: solo en la escena 1, el gancho para leer sin sonido (máximo 6 palabras, puede llevar números). En las demás, vacío.
+- destacar: en 3 a 5 escenas (nunca la primera), la cifra o el nombre clave de esa escena, escrito para leer, con números ("1974", "US$ 5 MILLONES", "13 GOLES", "CARLOVICH"). Máximo 18 caracteres. Se muestra en grande cuando se dice. Solo datos que estén en el material de referencia. En las demás escenas, vacío.
 - foto: CADA persona real que se nombra (jugador, técnico, dirigente, representante) tiene que tener su nombre en el campo foto en al menos una escena. Para un equipo, podés poner su estadio ("Estadio Jorge Luis Hirschi"), nunca un escudo. Si en esa escena el protagonista es un jugador o técnico real y conocido, su nombre completo como figura en Wikipedia ("Diego Maradona", "Claudio Caniggia"). Se va a buscar una foto real con licencia libre. Si no, vacío. Usalo en las escenas donde se habla de esa persona.
 - prompt: descripción EN INGLÉS de una ilustración para esa escena (se usa si no hay foto): concreta y visual (qué pasa, dónde, época, luz, emoción).
   - Nunca nombres de personas reales en el prompt: describilas ("a curly-haired Argentine striker in a light blue and white striped shirt").
@@ -60,5 +61,5 @@ Respondé SOLO con un JSON válido con esta forma exacta:
   "miniatura": { "linea1": "...", "linea2": "...", "emoji": "...", "foto": "...", "dato": "...", "prompt": "..." },
   "veredicto": "",
   "fuentes": ["..."],
-  "escenas": [ { "texto_voz": "...", "texto_pantalla": "...", "foto": "", "prompt": "...", "broll": [], "emoji": "...", "cartel": null } ]
+  "escenas": [ { "texto_voz": "...", "texto_pantalla": "...", "foto": "", "prompt": "...", "broll": [], "emoji": "...", "cartel": null, "destacar": "" } ]
 }

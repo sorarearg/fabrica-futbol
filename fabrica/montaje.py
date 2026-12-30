@@ -618,6 +618,18 @@ def generar(contenido, serie_nombre, usuario, carpeta, segundos_max=None):
         dur_gancho = tiempos[0][1]
         palabras = [p for p in palabras if p[3] != 0]
     subtitulos(palabras, gancho, serie_nombre, usuario, dur_gancho, total, trabajo / "subs.ass")
+    if cfg.get("destacados", True):
+        try:
+            from . import destacados
+            marcas = {i: e.get("destacar") for i, e in enumerate(contenido["escenas"][:len(escenas)]) if e.get("destacar")}
+            extra = destacados.lineas_marcadas(palabras, marcas, desde=dur_gancho if not intro else tiempos[0][1])
+            if extra:
+                ass = (trabajo / "subs.ass").read_text(encoding="utf-8")
+                ass = ass.replace("\n[Events]", "\n" + destacados.ESTILO.format(fuente=_fuente_subs()) + "\n\n[Events]", 1)
+                (trabajo / "subs.ass").write_text(ass.rstrip("\n") + "\n" + "\n".join(extra) + "\n", encoding="utf-8")
+                util.log("Palabras destacadas:", len(extra))
+        except Exception as e:  # noqa
+            util.log("Las palabras destacadas fallaron, sigo sin ellas:", util.ocultar(e))
 
     # 4) mezcla final: fondo + subtítulos + barra de progreso + voz (+ música)
     musica = _musica(cfg)

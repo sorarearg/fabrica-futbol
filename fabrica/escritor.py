@@ -249,7 +249,8 @@ def validar(d):
                             "prompt": str(e.get("prompt") or "").strip(),
                             "foto": _limpiar(e.get("foto"))[:80],
                             "broll": _broll(e.get("broll")),
-                            "cartel": _cartel(e.get("cartel"))})
+                            "cartel": _cartel(e.get("cartel")),
+                            "destacar": _destacar(e.get("destacar"))})
     if escenas and not escenas[0]["texto_pantalla"]:
         escenas[0]["texto_pantalla"] = " ".join(escenas[0]["texto_voz"].split()[:6])
     carrusel = []
@@ -315,6 +316,30 @@ def _material(fuentes, nivel):
                f'{f.get("score", "?")} veces su promedio')
         bloques.append(cab + ("\n" + texto[:3000] if nivel == 0 and texto else ""))
     return "\n\n".join(bloques)
+
+
+def _protagonistas_recientes(titulos_previos, cuantos=40):
+    """Apellidos de los protagonistas de los últimos videos (vienen como '… [protagonista: Nombre]')."""
+    out = set()
+    for t in titulos_previos[:cuantos]:
+        m = re.search(r"\[protagonista: ([^\]]+)\]", t)
+        if m:
+            pal = [w for w in re.findall(r"[a-záéíóúñü]+", m.group(1).lower()) if len(w) >= 4]
+            if pal:
+                out.add(pal[-1])
+    return out
+
+
+def _repite_protagonista(c, recientes):
+    texto = " ".join(str(c.get(k) or "") for k in ("tema", "gancho")) + " " + " ".join(c.get("wikipedia") or [])
+    pal = set(re.findall(r"[a-záéíóúñü]+", texto.lower()))
+    return bool(recientes & pal)
+
+
+def _destacar(v):
+    """Palabra o cifra corta para mostrar en grande en esa escena (máx. 18 caracteres)."""
+    v = _limpiar(v)
+    return v[:18] if 2 <= len(v) <= 18 else ""
 
 
 def _previos(titulos_previos):
@@ -570,9 +595,13 @@ def elegir_tema(serie, titulos_previos, tema=None, material_yt=""):
             return 0.0
     candidatas.sort(key=puntos, reverse=True)
     util.log("Candidatas:", " | ".join(f'{c["tema"][:60]} ({puntos(c):g})' for c in candidatas))
+    recientes = _protagonistas_recientes(titulos_previos)
     for c in candidatas[:5]:
         if puntos(c) < minimo and not tema:
             break
+        if not tema and _repite_protagonista(c, recientes):
+            util.log("Protagonista ya contado hace poco, descarto:", c["tema"])
+            continue
         consultas = [x for x in (c.get("wikipedia") or []) if x][:3] + ([tema] if tema else [])
         articulos = wiki.material(consultas, maximo_total=9000)
         if articulos or (fuente in ("actualidad", "pantalla") and solo_datos) or \
