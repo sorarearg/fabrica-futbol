@@ -2308,5 +2308,28 @@
       }
     },
     "extra": false
+  },
+  {
+    "fecha": "2026-12-31",
+    "hora": "18:01",
+    "serie": "pantalla_archivo",
+    "titulo": "La condición de Maradona a Coppola",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18165779941460027"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "EburZjpxjH0"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1181081717871495"
+      }
+    },
+    "extra": false,
+    "protagonista": "Diego Maradona"
   }
 ]
